@@ -21,3 +21,4 @@ One line per new or refreshed article: date | slug | target keyword | new/refres
 2026-11-23 | property-condition-assessments-greenville-spartanburg-sc | property condition assessment greenville sc | new
 2026-11-25 | property-condition-assessments-greenville-nc | property condition assessment greenville nc | new
 2026-11-27 | property-condition-assessments-roanoke-va | property condition assessment roanoke va | new
+2026-11-30 | property-condition-assessments-myrtle-beach-sc | property condition assessment myrtle beach sc | new
