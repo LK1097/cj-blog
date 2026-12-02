@@ -1,6 +1,6 @@
 ---
 title: 'Property Condition Assessment in Lynchburg, VA'
-description: 'Commercial property condition assessments in Lynchburg, VA: James River flood history, historic downtown and Fifth Street rehabs, and hillside sites.'
+description: 'Commercial property condition assessments in Lynchburg, VA: James River flood history, historic downtown and Fifth Street rehabs, and steep hillside sites.'
 date: '2026-12-02'
 updated: '2026-12-02'
 slug: property-condition-assessments-lynchburg-va
