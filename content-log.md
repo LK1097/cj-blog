@@ -23,3 +23,4 @@ One line per new or refreshed article: date | slug | target keyword | new/refres
 2026-11-27 | property-condition-assessments-roanoke-va | property condition assessment roanoke va | new
 2026-11-30 | property-condition-assessments-myrtle-beach-sc | property condition assessment myrtle beach sc | new
 2026-12-02 | property-condition-assessments-lynchburg-va | property condition assessment lynchburg va | new
+2026-12-04 | commercial-property-inspection | commercial property inspection | new
