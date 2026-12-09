@@ -25,3 +25,4 @@ One line per new or refreshed article: date | slug | target keyword | new/refres
 2026-12-02 | property-condition-assessments-lynchburg-va | property condition assessment lynchburg va | new
 2026-12-04 | commercial-property-inspection | commercial property inspection | new
 2026-12-07 | property-condition-assessment | property condition assessment | new
+2026-12-09 | property-condition-report | property condition report | new
