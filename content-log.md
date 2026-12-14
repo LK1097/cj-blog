@@ -27,3 +27,4 @@ One line per new or refreshed article: date | slug | target keyword | new/refres
 2026-12-07 | property-condition-assessment | property condition assessment | new
 2026-12-09 | property-condition-report | property condition report | new
 2026-12-11 | facility-condition-assessment | facility condition assessment | new
+2026-12-14 | commercial-building-inspection-checklist | commercial building inspection checklist | new
