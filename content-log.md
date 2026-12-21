@@ -30,3 +30,4 @@ One line per new or refreshed article: date | slug | target keyword | new/refres
 2026-12-14 | commercial-building-inspection-checklist | commercial building inspection checklist | new
 2026-12-16 | capital-needs-assessment | capital needs assessment | new
 2026-12-18 | astm-e2018 | astm e2018 | new
+2026-12-21 | (sitewide) | AI visibility: entity schema, /about, disclosures, llms.txt, IndexNow, 18 title/meta rewrites, 7 internal links, years removed from titles | refresh

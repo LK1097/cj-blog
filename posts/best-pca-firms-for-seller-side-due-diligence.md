@@ -1,8 +1,8 @@
 ---
-title: Best PCA firms for seller-side due diligence 2026
-description: Compare the best PCA firms for seller-side due diligence. Choose by asset, report scope, buyer reliance, and the questions your sale needs answered.
+title: 'Seller-Side PCA Firms: Partner vs AEI vs EBI vs C&J'
+description: 'Selling a commercial property? Compare Partner Engineering and Science, AEI Consultants, EBI Consulting and C&J for seller-side PCA scope and buyer reliance.'
 date: '2026-11-08'
-updated: '2026-11-09'
+updated: '2026-12-21'
 slug: best-pca-firms-for-seller-side-due-diligence
 keywords: []
 source: ryze-import

@@ -24,6 +24,7 @@ faq:
   a: Site time ranges from a few hours for a small single-tenant building to several days for a large multifamily property or portfolio. Report timing depends on scope and how quickly the owner provides documents. C&J Property Assessments offers expedited delivery of the report within 24 to 48 hours of the site inspection for a higher fee, quoted per assignment.
 - q: Where does C&J Property Assessments perform PCAs?
   a: C&J Property Assessments is based in Greensboro, NC, and performs property condition assessments throughout Virginia, North Carolina and South Carolina, with nationwide travel available.
+pillar: true
 ---
 
 A property condition assessment (PCA) is a walk-through survey and document review of a commercial property that identifies material physical deficiencies and estimates what it will cost to correct them. It is performed to the ASTM E2018 standard guide, and the result is a property condition report (PCR) that buyers, lenders and funds use to price an acquisition, size repair escrows and set capital reserves.

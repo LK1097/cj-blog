@@ -1,8 +1,8 @@
 ---
-title: 'Commercial property condition assessments in Charleston, SC: what to expect (2026)'
-description: 'Commercial property condition assessment (PCA) in Charleston, SC: what the report covers, local issues to ask about, and how to order one before closing.'
+title: 'Property Condition Assessment in Charleston, SC'
+description: 'Commercial PCAs in Charleston, SC: salt-air corrosion, humidity, flood and wind exposure, historic building stock, what the report covers and how to order one.'
 date: '2026-11-16'
-updated: '2026-11-16'
+updated: '2026-12-21'
 slug: property-condition-assessments-charleston-sc
 keywords:
 - property condition assessment Charleston SC
@@ -19,6 +19,8 @@ faq:
   a: Timing depends on site access, document availability and scope, so confirm dates in the proposal. C&J offers expedited 24-48 hour report delivery for an additional fee; call to order.
 - q: Does a PCA include environmental or zoning review?
   a: No. Environmental site assessments and zoning reports are separate products. Confirm with your lender and advisers whether you need them alongside the PCA.
+service_city: Charleston
+service_state: SC
 ---
 
 <p>If you are buying, refinancing or holding commercial property in Charleston, South Carolina, a property condition assessment (PCA) tells you what condition the building is really in and what it is likely to cost over the next several years. This guide explains what a PCA covers, what to ask about in the Lowcountry, and how to order one.</p>

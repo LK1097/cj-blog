@@ -1,5 +1,5 @@
 ---
-title: 'C&J vs Partner ESI: which is better in 2026'
+title: 'C&J vs Partner ESI: which is better'
 description: 'C&J Property Assessments vs Partner ESI: choose focused PCA reporting or broader technical due diligence. Compare scope, timing, and acquisition fit.'
 date: '2026-11-10'
 updated: '2026-11-10'

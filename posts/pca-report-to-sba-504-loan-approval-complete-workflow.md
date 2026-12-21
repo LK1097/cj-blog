@@ -1,5 +1,5 @@
 ---
-title: 'PCA report to SBA 504 loan approval: complete 2026 workflow'
+title: 'PCA report to SBA 504 loan approval: complete workflow'
 description: Connect your PCA report to SBA 504 loan approval with lender-defined scope, repair tracking, and acceptance evidence. Confirm requirements before inspection.
 date: '2026-11-12'
 updated: '2026-11-12'

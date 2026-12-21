@@ -1,8 +1,8 @@
 ---
-title: Partner ESI alternatives in 2026
-description: Compare Partner ESI alternatives for commercial property due diligence. Choose C&J for focused PCA work, or a broader firm for multidisciplinary scope.
+title: 'Partner ESI Alternatives for PCA and Due Diligence'
+description: 'Looking for a Partner ESI alternative? Compare Terracon for combined geotechnical and environmental scope with C&J for focused PCA work in NC, SC and VA.'
 date: '2026-11-08'
-updated: '2026-11-09'
+updated: '2026-12-21'
 slug: partner-esi-alternatives
 keywords: []
 source: ryze-import

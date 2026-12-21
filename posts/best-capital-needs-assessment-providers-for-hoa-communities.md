@@ -1,5 +1,5 @@
 ---
-title: Best capital needs assessment providers for HOA communities 2026
+title: 'Best capital needs assessment providers for HOA communities'
 description: Compare the best capital needs assessment providers for HOA communities. Match reserve studies, engineering reviews, and due diligence to your board’s needs.
 date: '2026-11-08'
 updated: '2026-11-08'

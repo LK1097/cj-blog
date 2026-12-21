@@ -1,5 +1,5 @@
 ---
-title: Best property condition assessment companies for NNN investors 2026
+title: 'Property Condition Assessment Firms for NNN Investors'
 description: Compare the best PCA companies for NNN investors. Choose by regional fit, engineering needs, and lease-related risks before commissioning your report.
 date: '2026-11-08'
 updated: '2026-11-08'

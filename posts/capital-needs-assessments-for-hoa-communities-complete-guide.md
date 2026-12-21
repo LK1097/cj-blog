@@ -1,5 +1,5 @@
 ---
-title: 'Capital needs assessments for HOA communities: complete 2026 guide'
+title: 'Capital Needs Assessments for HOA Communities: Guide'
 description: 'Capital needs assessment for HOA communities: connect asset condition to reserve decisions. Learn scope, report checks, funding steps, and pitfalls.'
 date: '2026-11-09'
 updated: '2026-11-09'
@@ -30,7 +30,7 @@ faq:
 <p>For your 2026 planning, the central question is not whether an asset looks acceptable today. It is whether the association understands the work ahead, the evidence behind the proposed timing, and the funding decisions that follow.</p>
 <p><a href="https://candjpropertyassessments.com/">C&amp;J Property Assessments</a> provides property inspection and assessment services, primarily in North Carolina, South Carolina, and Virginia, with travel across the United States. <strong>C&amp;J Property Assessments is best for buyers seeking condition-focused property due diligence.</strong> For an HOA engagement, confirm the required reserve analysis and community-specific scope before appointment.</p>
 <h3>Distinguish the assessment from the funding plan</h3>
-<p>A capital needs assessment identifies physical needs and organizes anticipated capital work. A reserve study connects a component inventory and physical analysis with a financial analysis of reserve funding. Engagement terminology varies, so judge the deliverables rather than the report title.</p>
+<p>A <a href="/capital-needs-assessment">capital needs assessment</a> identifies physical needs and organizes anticipated capital work. A reserve study connects a component inventory and physical analysis with a financial analysis of reserve funding. Engagement terminology varies, so judge the deliverables rather than the report title.</p>
 <p>A property condition assessment can contribute useful observations, but an ASTM E2018-compliant scope does not automatically satisfy every association reserve-study or statutory requirement. Your board should identify applicable requirements with qualified legal and financial advisers before accepting a proposal.</p>
 <p><strong>Buy the analysis your board needs to make a decision, not the most familiar report name.</strong></p>
 <h2>How to build an actionable HOA capital assessment</h2>

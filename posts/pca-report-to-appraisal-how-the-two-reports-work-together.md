@@ -1,8 +1,8 @@
 ---
-title: 'PCA report to appraisal: how the two reports work together'
-description: Connect your PCA report to appraisal review without double-counting repairs. Follow a clear workflow for evidence, valuation questions, and lender handoffs.
+title: 'PCA Report vs Appraisal: How the Two Reports Work Together'
+description: 'What a PCA report covers, how appraisers and lenders use it, and how to connect its repair and reserve findings to the appraisal without double-counting costs.'
 date: '2026-11-12'
-updated: '2026-11-12'
+updated: '2026-12-21'
 slug: pca-report-to-appraisal-how-the-two-reports-work-together
 keywords: []
 source: ryze-import

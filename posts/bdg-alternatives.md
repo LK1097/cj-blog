@@ -1,5 +1,5 @@
 ---
-title: BDG alternatives in 2026
+title: 'BDG alternatives'
 description: Compare BDG alternatives for investor due diligence. Choose C&J for regional PCA needs, or specialist engineering for defined technical investigations.
 date: '2026-11-03'
 updated: '2026-11-03'

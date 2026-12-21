@@ -1,5 +1,5 @@
 ---
-title: 'PCA findings to CapEx reserve budget: complete 2026 workflow'
+title: 'PCA findings to CapEx reserve budget: complete workflow'
 description: Turn PCA findings to CapEx reserve budget decisions with a traceable workflow. Separate repairs, schedule capital needs, and verify funding by period.
 date: '2026-11-11'
 updated: '2026-11-11'

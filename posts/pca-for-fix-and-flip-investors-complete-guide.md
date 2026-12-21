@@ -1,5 +1,5 @@
 ---
-title: 'PCA for fix-and-flip investors: complete 2026 guide'
+title: 'PCA for fix-and-flip investors: complete guide'
 description: PCA for fix-and-flip investors should guide the purchase decision. Define inspection scope, prioritize repairs, and resolve unknowns before closing.
 date: '2026-11-05'
 updated: '2026-11-05'
@@ -88,7 +88,7 @@ faq:
 </ul>
 <figure><img alt="Assessment findings grouped around their effect on the acquisition decision" height="933" loading="lazy" src="/static/img/pca-for-fix-and-flip-investors-complete-guide-1.webp" width="1400"/><figcaption>Keep observed deficiencies, planned work, specialist questions, and access gaps distinct.</figcaption></figure>
 <h3>Convert the report into a contractor-ready scope</h3>
-<p>Start with your own cross-reference between the assessment findings and the planned renovation. Then obtain contractor input for the work you intend to authorize; a condition report is not a construction contract.</p>
+<p>Start with your own cross-reference between the assessment findings and the planned renovation. Then obtain contractor input for the work you intend to authorize; a <a href="/property-condition-report">condition report</a> is not a construction contract.</p>
 <p>Separate repair necessity from finish selection. A damaged subfloor and a preferred flooring upgrade affect the same room, but they answer different investment questions.</p>
 <p>For your 2026 rehabilitation plan, retain the source of each scope item: assessment observation, specialist conclusion, contractor proposal, or investor preference. This helps you identify work that still depends on an unresolved assumption rather than treating every item as equally certain.</p>
 <ul>

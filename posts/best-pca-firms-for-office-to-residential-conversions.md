@@ -1,5 +1,5 @@
 ---
-title: Best PCA firms for office-to-residential conversions 2026
+title: 'Best PCA firms for office-to-residential conversions'
 description: Compare the best PCA firms for office-to-residential conversions by scope. Choose acquisition due diligence, then define conversion feasibility separately.
 date: '2026-11-08'
 updated: '2026-11-09'

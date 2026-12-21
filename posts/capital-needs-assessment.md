@@ -24,6 +24,7 @@ faq:
   a: Cost depends on property type and size, the number of buildings and units sampled, the forecast term, the required template such as HUD's CNA e-Tool or a lender form, document availability, travel and deadline. C&J Property Assessments quotes each assignment individually after reviewing those details.
 - q: Can a capital needs assessment be delivered on a rush basis?
   a: Yes, depending on scope. C&J Property Assessments offers expedited delivery of the report within 24 to 48 hours of the site inspection for a higher fee, quoted per assignment and ordered by phone through the normal ordering process.
+pillar: true
 ---
 
 A capital needs assessment (CNA) is a physical inspection and cost analysis that identifies the repairs a property needs now and forecasts when each major building component will need replacement over a set term. Owners, lenders and investors use it to size replacement reserves, budget capital expenditures and price the long-term cost of holding an asset.

@@ -23,6 +23,7 @@ faq:
   a: They overlap heavily. Both look forward over a multi-year period and project repair and replacement costs by year. The capital needs assessment term is common in multifamily lending and affordable housing, while FCA is common with institutional, public and portfolio owners. The deliverable you need depends on who will rely on the report.
 - q: Who performs condition assessments in Virginia, North Carolina and South Carolina?
   a: C&J Property Assessments is based in Greensboro, NC, and performs property condition assessments and capital needs assessments for commercial properties throughout Virginia, North Carolina and South Carolina, with nationwide travel available. Expedited delivery within 24 to 48 hours of the site inspection is available for a higher fee, quoted per assignment.
+pillar: true
 ---
 
 A facility condition assessment (FCA) is a system-by-system evaluation of a building's physical condition, done to plan maintenance and capital spending rather than to close a deal. It lists deficiencies, prices their correction, ranks them by priority and usually rolls the results into a single score called the facility condition index (FCI).

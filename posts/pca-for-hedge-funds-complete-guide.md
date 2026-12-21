@@ -1,5 +1,5 @@
 ---
-title: 'PCA for hedge funds: complete 2026 guide'
+title: 'PCA for hedge funds: complete guide'
 description: PCA for hedge funds starts with the right scope. Connect property findings to underwriting, capital reserves, and acquisition decisions with this guide.
 date: '2026-11-06'
 updated: '2026-11-06'

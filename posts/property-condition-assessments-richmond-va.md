@@ -1,8 +1,8 @@
 ---
-title: 'Commercial property condition assessments in Richmond, VA: what to expect (2026)'
-description: 'Commercial property condition assessment (PCA) in Richmond, VA: what the report covers, local issues to ask about, and how to order one before closing.'
+title: 'Property Condition Assessment in Richmond, VA'
+description: 'Commercial PCAs in Richmond, VA: older and historic buildings, masonry and parapets, freeze-thaw damage, aging MEP systems, and how to order a report.'
 date: '2026-11-16'
-updated: '2026-11-16'
+updated: '2026-12-21'
 slug: property-condition-assessments-richmond-va
 keywords:
 - property condition assessment Richmond VA
@@ -19,6 +19,8 @@ faq:
   a: Timing depends on site access, document availability and scope, so confirm dates in the proposal. C&J offers expedited 24-48 hour report delivery for an additional fee; call to order.
 - q: Does a PCA include environmental or zoning review?
   a: No. Environmental site assessments and zoning reports are separate products. Confirm with your lender and advisers whether you need them alongside the PCA.
+service_city: Richmond
+service_state: VA
 ---
 
 <p>If you are buying, refinancing or holding commercial property in Richmond, Virginia, a property condition assessment (PCA) tells you what condition the building is really in and what it is likely to cost over the next several years. This guide explains what a PCA covers, what to ask about in central Virginia, and how to order one.</p>

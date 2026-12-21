@@ -23,6 +23,8 @@ faq:
   a: Timing depends on site access, document availability and scope, so confirm dates in the written proposal. C&J offers expedited delivery of the report within 24 to 48 hours of the site inspection for a higher fee, quoted per assignment. Call to order rush work.
 - q: Is a PCA a code compliance inspection?
   a: No. A PCA is a condition survey, not a code compliance inspection. It can note visible life-safety and accessibility concerns, but code, permit and zoning questions should be confirmed with the City of Winston-Salem and Forsyth County inspections and planning offices.
+service_city: Winston-Salem
+service_state: NC
 ---
 
 A property condition assessment (PCA) in Winston-Salem, NC is a walk-through survey and document review of a commercial property that identifies physical deficiencies, immediate repairs and expected capital needs. Winston-Salem's commercial stock ranges from early 20th-century tobacco factories converted to offices, labs and apartments to modern distribution buildings along the I-40 and US-52 corridors, and each carries a different capital profile.

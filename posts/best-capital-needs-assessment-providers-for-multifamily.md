@@ -1,5 +1,5 @@
 ---
-title: Best capital needs assessment providers for multifamily 2026
+title: 'Best capital needs assessment providers for multifamily'
 description: Compare the best capital needs assessment providers for multifamily. Choose by lender acceptance, reserve-plan detail, and acquisition diligence scope.
 date: '2026-11-08'
 updated: '2026-11-08'

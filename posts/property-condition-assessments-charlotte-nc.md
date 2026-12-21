@@ -1,8 +1,8 @@
 ---
-title: 'Commercial property condition assessments in Charlotte, NC: what to expect (2026)'
-description: 'Commercial property condition assessment (PCA) in Charlotte, NC: what the report covers, local issues to ask about, and how to order one before closing.'
+title: 'Property Condition Assessment in Charlotte, NC'
+description: 'Commercial PCAs in Charlotte, NC: building envelope and water intrusion, rooftop and central plant HVAC, multifamily and mixed-use risks, and how to order.'
 date: '2026-11-16'
-updated: '2026-11-16'
+updated: '2026-12-21'
 slug: property-condition-assessments-charlotte-nc
 keywords:
 - property condition assessment Charlotte NC
@@ -19,6 +19,8 @@ faq:
   a: Timing depends on site access, document availability and scope, so confirm dates in the proposal. C&J offers expedited 24-48 hour report delivery for an additional fee; call to order.
 - q: Does a PCA include environmental or zoning review?
   a: No. Environmental site assessments and zoning reports are separate products. Confirm with your lender and advisers whether you need them alongside the PCA.
+service_city: Charlotte
+service_state: NC
 ---
 
 <p>If you are buying, refinancing or holding commercial property in Charlotte, North Carolina, a property condition assessment (PCA) tells you what condition the building is really in and what it is likely to cost over the next several years. This guide explains what a PCA covers, what to ask about in the Charlotte metro, and how to order one.</p>

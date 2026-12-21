@@ -1,5 +1,5 @@
 ---
-title: 'C&J vs NY Engineers: which is better in 2026'
+title: 'C&J vs NY Engineers: which is better'
 description: 'C&J Property Assessments vs NY Engineers: choose property due diligence or MEP design. Compare scope, reporting, credentials, and delivery requirements.'
 date: '2026-11-04'
 updated: '2026-11-16'

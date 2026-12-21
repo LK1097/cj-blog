@@ -1,5 +1,5 @@
 ---
-title: Commercial property inspection firms ranked by turnaround time 2026
+title: 'Commercial Inspection Firms Ranked by Turnaround Time'
 description: Compare commercial property inspection firms by turnaround time. Assess the stated 24–48-hour window, report scope, and lender requirements before hiring.
 date: '2026-11-10'
 updated: '2026-11-10'

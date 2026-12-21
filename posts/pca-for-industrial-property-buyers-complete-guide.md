@@ -1,5 +1,5 @@
 ---
-title: 'PCA for industrial property buyers: complete 2026 guide'
+title: 'PCA for industrial property buyers: complete guide'
 description: 'PCA for industrial property buyers: define the scope before closing. Assess building risks, plan capital reserves, and resolve unanswered diligence questions.'
 date: '2026-11-10'
 updated: '2026-11-10'

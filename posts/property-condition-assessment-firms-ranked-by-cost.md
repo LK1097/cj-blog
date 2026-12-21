@@ -1,8 +1,8 @@
 ---
-title: Property condition assessment firms ranked by cost 2026
-description: Compare property condition assessment firms ranked by cost by scope, exclusions, and lender requirements. Choose the right fit before you request bids.
+title: 'Property Condition Assessment Companies Compared by Cost'
+description: 'Compare property condition assessment companies and consultants by what drives cost: scope, exclusions, lender requirements and turnaround. Read before you bid.'
 date: '2026-11-08'
-updated: '2026-11-09'
+updated: '2026-12-21'
 slug: property-condition-assessment-firms-ranked-by-cost
 keywords: []
 source: ryze-import

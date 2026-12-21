@@ -1,8 +1,8 @@
 ---
-title: 'PCA for multifamily owners: complete 2026 guide'
-description: 'PCA for multifamily owners: define scope before hiring. Plan apartment access, assess repair priorities, and turn findings into actionable capital decisions.'
+title: 'Multifamily Property Condition Assessment: Owner''s Guide'
+description: 'A multifamily property condition assessment for owners: scope, unit sampling, access planning, repair priorities and turning the report into capital plans.'
 date: '2026-11-09'
-updated: '2026-11-09'
+updated: '2026-12-21'
 slug: pca-for-multifamily-owners-complete-guide
 keywords: []
 source: ryze-import

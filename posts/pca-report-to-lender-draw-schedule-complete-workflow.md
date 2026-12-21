@@ -1,5 +1,5 @@
 ---
-title: 'PCA report to lender draw schedule: complete 2026 workflow'
+title: 'PCA report to lender draw schedule: complete workflow'
 description: 'PCA report to lender draw schedule: use approval gates to connect findings, repair scopes, milestones, and release evidence without confusing funding roles.'
 date: '2026-11-13'
 updated: '2026-11-13'

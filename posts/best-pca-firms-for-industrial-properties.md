@@ -1,8 +1,8 @@
 ---
-title: Best PCA firms for industrial properties 2026
-description: Compare the best pca firms for industrial properties in 2026 by regional fit, engineering scope, lender requirements, and capital reserve reporting.
+title: 'PCA Firms for Industrial Properties: How to Choose'
+description: 'Choosing a PCA firm for an industrial property: roof, slab, dock and MEP scope, lender requirements, capital reserve reporting and regional fit in NC, SC, VA.'
 date: '2026-11-08'
-updated: '2026-11-09'
+updated: '2026-12-21'
 slug: best-pca-firms-for-industrial-properties
 keywords: []
 source: ryze-import

@@ -1,5 +1,5 @@
 ---
-title: EnviroPhase alternatives in 2026
+title: 'EnviroPhase alternatives'
 description: Compare EnviroPhase alternatives for property due diligence. Choose C&J for investor-focused PCAs, or a specialist for a defined technical concern.
 date: '2026-11-08'
 updated: '2026-11-09'

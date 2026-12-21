@@ -1,5 +1,5 @@
 ---
-title: Inspection Support Network alternatives in 2026
+title: 'Inspection Support Network alternatives'
 description: Compare Inspection Support Network alternatives in 2026. Choose C&J for commercial property assessments or evaluate Spectora for inspection reporting.
 date: '2026-11-10'
 updated: '2026-11-10'

@@ -23,6 +23,8 @@ faq:
   a: Timing depends on site access, document availability and scope, so confirm dates in the written proposal. C&J offers expedited delivery of the report within 24 to 48 hours of the site inspection for a higher fee, quoted per assignment. Call to order rush work.
 - q: Is a PCA a code compliance inspection?
   a: No. A PCA is a condition survey, not a code compliance inspection. It can note visible life-safety and accessibility concerns, but code, permit and zoning questions should be confirmed with the City of Greenville, the City of Spartanburg, or Greenville or Spartanburg County, depending on where the property sits.
+service_city: Greenville-Spartanburg
+service_state: SC
 ---
 
 A property condition assessment (PCA) in Greenville-Spartanburg, SC is a walk-through survey and document review of a commercial property that identifies physical deficiencies, immediate repairs and expected capital needs. The Upstate's commercial stock runs from early 20th-century textile mills converted to apartments and offices to modern bulk distribution buildings along I-85 and I-26, and each type carries a different capital profile.

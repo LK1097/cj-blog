@@ -1,5 +1,5 @@
 ---
-title: Vertex Engineering alternatives in 2026
+title: 'Vertex Engineering alternatives'
 description: Compare Vertex Engineering alternatives for commercial due diligence. Match PCA, structural, and environmental scopes to your acquisition and lender needs.
 date: '2026-11-08'
 updated: '2026-11-08'

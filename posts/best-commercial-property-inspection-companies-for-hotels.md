@@ -1,8 +1,8 @@
 ---
-title: Best commercial property inspection companies for hotels 2026
-description: Compare the best commercial property inspection companies for hotels. Choose by regional fit, engineering needs, environmental scope, and buyer requirements.
+title: 'Hotel Property Inspection: Choosing a Commercial Firm'
+description: 'Commercial hotel property inspection: what the scope should cover (PIP items, guestrooms, MEP, life safety), what lenders need and how to choose the right firm.'
 date: '2026-11-08'
-updated: '2026-11-09'
+updated: '2026-12-21'
 slug: best-commercial-property-inspection-companies-for-hotels
 keywords: []
 source: ryze-import

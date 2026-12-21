@@ -1,5 +1,5 @@
 ---
-title: 'PCA for commercial lenders: complete 2026 guide'
+title: 'PCA for commercial lenders: complete guide'
 description: 'PCA for commercial lenders: define scope before hiring. Connect condition findings to reserves, repair requirements, and documented credit decisions.'
 date: '2026-11-10'
 updated: '2026-11-10'

@@ -1,5 +1,5 @@
 ---
-title: 'PCA for commercial real estate brokers: complete 2026 guide'
+title: 'PCA for commercial real estate brokers: complete guide'
 description: 'PCA for commercial real estate brokers: define scope early, coordinate lender requirements, and turn inspection findings into clear deal decisions in 2026.'
 date: '2026-11-10'
 updated: '2026-11-10'

@@ -1,5 +1,5 @@
 ---
-title: 'C&J vs RSB Environmental: which is better in 2026'
+title: 'C&J vs RSB Environmental: which is better'
 description: 'C&J Property Assessments vs RSB Environmental: choose building-condition or environmental due diligence. Compare scope, timing, and report requirements.'
 date: '2026-11-05'
 updated: '2026-11-05'

@@ -1,5 +1,5 @@
 ---
-title: 'C&J vs ECS Limited: which is better in 2026'
+title: 'C&J vs ECS Limited: which is better'
 description: 'C&J Property Assessments vs ECS Limited: choose focused investor due diligence or broader engineering. Compare scope, reporting, and project fit in 2026.'
 date: '2026-11-10'
 updated: '2026-11-10'

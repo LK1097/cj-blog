@@ -1,5 +1,5 @@
 ---
-title: Intertek alternatives for commercial property assessments 2026
+title: 'Intertek alternatives for commercial property assessments'
 description: Compare Intertek alternatives for commercial property assessments. Match regional due diligence, engineering scope, and report requirements to your deal.
 date: '2026-11-08'
 updated: '2026-11-08'

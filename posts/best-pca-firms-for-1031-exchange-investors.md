@@ -1,5 +1,5 @@
 ---
-title: Best PCA firms for 1031 exchange investors 2026
+title: 'Best PCA firms for 1031 exchange investors'
 description: Compare the best PCA firms for 1031 exchange investors. Choose by regional fit, lender scope, engineering needs, and deadlines before you commit.
 date: '2026-11-08'
 updated: '2026-11-08'

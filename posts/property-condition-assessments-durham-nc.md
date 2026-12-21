@@ -23,6 +23,8 @@ faq:
   a: Timing depends on site access, document availability and scope, so confirm dates in the written proposal. C&J offers expedited delivery of the report within 24 to 48 hours of the site inspection for a higher fee, quoted per assignment. Call to order rush work.
 - q: Is a PCA a code compliance inspection?
   a: No. A PCA is a condition survey, not a code compliance inspection. It can note visible life-safety and accessibility concerns, but code, permit and zoning questions should be confirmed with Durham City-County Building and Safety or the Durham City-County Planning Department.
+service_city: Durham
+service_state: NC
 ---
 
 A property condition assessment (PCA) in Durham, NC is a walk-through survey and document review of a commercial property that identifies physical deficiencies, immediate repairs and expected capital needs. Durham's building stock is unusually mixed: century-old tobacco warehouses converted to offices and apartments, lab and flex buildings around Research Triangle Park, and a large inventory of suburban office and garden apartments, and each carries different capital risk.

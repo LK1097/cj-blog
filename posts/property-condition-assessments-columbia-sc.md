@@ -1,8 +1,8 @@
 ---
-title: 'Commercial property condition assessments in Columbia, SC: what to expect (2026)'
-description: 'Commercial property condition assessment (PCA) in Columbia, SC: what the report covers, local issues to ask about, and how to order one before closing.'
+title: 'Property Condition Assessment in Columbia, SC'
+description: 'Commercial PCAs in Columbia, SC: HVAC remaining useful life, flat roofs and ponding, parking lot pavement, deferred maintenance, and how to order a report.'
 date: '2026-11-16'
-updated: '2026-11-16'
+updated: '2026-12-21'
 slug: property-condition-assessments-columbia-sc
 keywords:
 - property condition assessment Columbia SC
@@ -19,6 +19,8 @@ faq:
   a: Timing depends on site access, document availability and scope, so confirm dates in the proposal. C&J offers expedited 24-48 hour report delivery for an additional fee; call to order.
 - q: Does a PCA include environmental or zoning review?
   a: No. Environmental site assessments and zoning reports are separate products. Confirm with your lender and advisers whether you need them alongside the PCA.
+service_city: Columbia
+service_state: SC
 ---
 
 <p>If you are buying, refinancing or holding commercial property in Columbia, South Carolina, a property condition assessment (PCA) tells you what condition the building is really in and what it is likely to cost over the next several years. This guide explains what a PCA covers, what to ask about in the Midlands, and how to order one.</p>

@@ -1,5 +1,5 @@
 ---
-title: Best commercial property inspection firms for hedge funds 2026
+title: 'Best commercial property inspection firms for hedge funds'
 description: The best commercial property inspection firms for hedge funds depend on scope. Compare regional PCA support with multidisciplinary due diligence teams.
 date: '2026-11-08'
 updated: '2026-11-09'

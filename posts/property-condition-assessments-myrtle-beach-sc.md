@@ -23,6 +23,8 @@ faq:
   a: Timing depends on site access, document availability and scope, so confirm dates in the written proposal. C&J offers expedited delivery of the report within 24 to 48 hours of the site inspection for a higher fee, quoted per assignment. Call to order rush work.
 - q: Is a PCA a code compliance inspection?
   a: No. A PCA is a condition survey, not a code compliance inspection. It can note visible life-safety and accessibility concerns, but permit history, code, floodplain and zoning questions should be confirmed with the City of Myrtle Beach, the City of North Myrtle Beach or Horry County, depending on where the property sits.
+service_city: Myrtle Beach
+service_state: SC
 ---
 
 A property condition assessment (PCA) in Myrtle Beach, SC is a walk-through survey and document review of a commercial property that identifies physical deficiencies, immediate repairs and expected capital needs. On the Grand Strand, the questions that most often move the numbers are salt-air corrosion and concrete deterioration on oceanfront buildings, hurricane wind and water damage, flooding along the Waccamaw River and inland creeks, and the heavy wear that seasonal tourism puts on hotels, condominiums, restaurants and retail.

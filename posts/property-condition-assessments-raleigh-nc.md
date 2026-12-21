@@ -1,8 +1,8 @@
 ---
-title: 'Commercial property condition assessments in Raleigh, NC: what to expect (2026)'
-description: 'Commercial property condition assessment (PCA) in Raleigh, NC: what the report covers, local issues to ask about, and how to order one before closing.'
+title: 'Property Condition Assessment in Raleigh, NC'
+description: 'Commercial PCAs in Raleigh, NC: Triangle mixed-use, flex, retail and office stock, roof drainage and leak history, change-of-use questions, and how to order.'
 date: '2026-11-16'
-updated: '2026-11-16'
+updated: '2026-12-21'
 slug: property-condition-assessments-raleigh-nc
 keywords:
 - property condition assessment Raleigh NC
@@ -19,6 +19,8 @@ faq:
   a: Timing depends on site access, document availability and scope, so confirm dates in the proposal. C&J offers expedited 24-48 hour report delivery for an additional fee; call to order.
 - q: Does a PCA include environmental or zoning review?
   a: No. Environmental site assessments and zoning reports are separate products. Confirm with your lender and advisers whether you need them alongside the PCA.
+service_city: Raleigh
+service_state: NC
 ---
 
 <p>If you are buying, refinancing or holding commercial property in Raleigh, North Carolina, a property condition assessment (PCA) tells you what condition the building is really in and what it is likely to cost over the next several years. This guide explains what a PCA covers, what to ask about in the Triangle, and how to order one.</p>

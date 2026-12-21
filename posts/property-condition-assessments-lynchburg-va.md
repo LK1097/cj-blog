@@ -23,6 +23,8 @@ faq:
   a: Timing depends on site access, document availability and scope, so confirm dates in the written proposal. C&J offers expedited delivery of the report within 24 to 48 hours of the site inspection for a higher fee, quoted per assignment. Call to order rush work.
 - q: Is a PCA a code compliance inspection?
   a: No. A PCA is a condition survey, not a code compliance inspection. It can note visible life-safety and accessibility concerns, but permit history, certificates of occupancy, code and zoning questions should be confirmed with the City of Lynchburg or the county where the property sits.
+service_city: Lynchburg
+service_state: VA
 ---
 
 A property condition assessment (PCA) in Lynchburg, VA is a walk-through survey and document review of a commercial property that identifies physical deficiencies, immediate repairs and expected capital needs. In Lynchburg, the issues that most often move the numbers are the condition of century-old masonry buildings downtown and in the historic commercial districts, the quality of rehabilitation work done with historic tax credits, drainage on the city's steep sites, and flood history along the James River and its creeks.

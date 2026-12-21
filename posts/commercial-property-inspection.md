@@ -23,6 +23,7 @@ faq:
   a: Commercial real estate investors, lenders, private equity funds, hedge funds and brokers order commercial property inspections before acquisitions, refinancings, dispositions and capital planning. Investor-owned residential portfolios also get due-diligence inspections before purchase.
 - q: Where does C&J Property Assessments perform commercial property inspections?
   a: C&J Property Assessments is based in Greensboro, NC, and performs commercial property inspections throughout Virginia, North Carolina and South Carolina, with nationwide travel available.
+pillar: true
 ---
 
 A commercial property inspection is a walk-through survey and document review of an income-producing property that records the condition of its building systems and site, identifies deficiencies, and estimates the repairs and capital spending the property will need. Investors use it to price an acquisition, lenders use it to size repair escrows and reserves, and owners use it to plan capital budgets.

@@ -23,6 +23,7 @@ faq:
   a: Not automatically. A PCR is prepared for a named user and typically limits who may rely on it. A buyer or lender should confirm the report date, scope and reliance language, then request a reliance letter or order a new report if any of them does not fit the transaction.
 - q: Where does C&J Property Assessments prepare property condition reports?
   a: C&J Property Assessments is based in Greensboro, NC, and prepares property condition reports for commercial properties throughout Virginia, North Carolina and South Carolina, with nationwide travel available. Expedited delivery within 24 to 48 hours of the site inspection is available for a higher fee, quoted per assignment.
+pillar: true
 ---
 
 A property condition report (PCR) is the written deliverable of a commercial property condition assessment. It records the condition of the site and building systems, documents deficiencies with photographs, and puts opinions of cost against the repairs and replacements a buyer, owner or lender should expect.

@@ -23,6 +23,8 @@ faq:
   a: Timing depends on site access, document availability and scope, so confirm dates in the written proposal. C&J offers expedited delivery of the report within 24 to 48 hours of the site inspection for a higher fee, quoted per assignment. Call to order rush work.
 - q: Is a PCA a code compliance inspection?
   a: No. A PCA is a condition survey, not a code compliance inspection. It can note visible life-safety and accessibility concerns, but permit history, code and zoning questions should be confirmed with the City of Roanoke, Roanoke County or the City of Salem, depending on where the property sits.
+service_city: Roanoke
+service_state: VA
 ---
 
 A property condition assessment (PCA) in Roanoke, VA is a walk-through survey and document review of a commercial property that identifies physical deficiencies, immediate repairs and expected capital needs. In Roanoke, the questions that most often move the numbers are flood history along the Roanoke River and its tributary creeks, the condition of older masonry buildings downtown and in the historic neighborhoods, and the age of roofs, HVAC and paving on the valley's medical office, retail and industrial properties.

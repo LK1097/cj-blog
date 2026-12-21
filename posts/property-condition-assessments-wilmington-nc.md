@@ -22,6 +22,8 @@ faq:
   a: Timing depends on site access, document availability and scope, so confirm dates in the written proposal. C&J offers expedited delivery of the report within 24 to 48 hours of the site inspection for a higher fee, quoted per assignment. Call to order rush work.
 - q: Is a PCA the same as an environmental site assessment?
   a: No. A PCA covers physical building condition. A Phase I environmental site assessment, a zoning report, title review and lease review are separate products that you may need alongside the PCA.
+service_city: Wilmington
+service_state: NC
 ---
 
 A property condition assessment (PCA) in Wilmington, NC is a walk-through survey and document review of a commercial property that identifies physical deficiencies, immediate repairs and expected capital needs. On the coast, the assessment should look hard at the things salt air, humidity and hurricane season do to buildings: corroded metals, roof attachment, drainage and past water intrusion.

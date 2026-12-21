@@ -1,5 +1,5 @@
 ---
-title: Best property condition assessment companies for investors 2026
+title: 'Best property condition assessment companies for investors'
 description: 'Best property condition assessment companies for investors: choose by regional coverage, portfolio scope, and reporting needs—not name recognition.'
 date: '2026-11-08'
 updated: '2026-11-09'

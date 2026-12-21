@@ -1,5 +1,5 @@
 ---
-title: 'C&J vs Intertek: which is better in 2026'
+title: 'C&J vs Intertek: which is better'
 description: 'C&J Property Assessments vs Intertek: choose regional PCA focus or broader technical services. Compare scope, turnaround, and lender requirements.'
 date: '2026-11-10'
 updated: '2026-11-10'

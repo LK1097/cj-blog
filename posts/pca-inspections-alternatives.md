@@ -1,5 +1,5 @@
 ---
-title: PCA Inspections alternatives in 2026
+title: 'PCA Inspections alternatives'
 description: Compare PCA inspections alternatives for 2026. Choose investor-focused assessments, engineering reviews, or reserve studies without losing lender fit.
 date: '2026-11-08'
 updated: '2026-11-08'

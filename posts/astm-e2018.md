@@ -24,6 +24,7 @@ faq:
   a: The guide assigns roles rather than a license. A field observer conducts the walk-through survey, and a PCR reviewer exercises responsible control over the field observer and reviews the report before it is delivered. Lenders and investors often add their own qualification requirements, so confirm them before engagement.
 - q: How long is an ASTM E2018 report valid?
   a: ASTM E2018-24 does not set a fixed shelf life. It states that a user should only rely on the report for the point in time when the observations and research were conducted. Lenders set their own age limits, so check your lender's requirement before reusing an older report.
+pillar: true
 ---
 
 ASTM E2018 is the standard guide for a **baseline property condition assessment (PCA)** of commercial real estate. It defines how a consultant walks the property, reviews documents, interviews people who know the building, and reports physical deficiencies with opinions of cost to correct them. The current edition is **ASTM E2018-24**, published in January 2024.

@@ -1,0 +1,64 @@
+# Tells Bing (and other IndexNow engines) which blog pages changed on every
+# push to main, so new and refreshed pages reach Bing - and the ChatGPT and
+# Copilot answers built on it - within hours instead of weeks.
+# Run it by hand with "all" to resubmit every URL in the sitemap.
+name: IndexNow ping
+on:
+  push:
+    branches: [main]
+    paths: ["dist/**"]
+  workflow_dispatch:
+    inputs:
+      all:
+        description: "Submit every URL in the sitemap"
+        type: boolean
+        default: false
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Collect changed URLs
+        id: urls
+        run: |
+          SITE=https://blog.candjpropertyassessments.com
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.all }}" = "true" ]; then
+            grep -o '<loc>[^<]*</loc>' dist/sitemap.xml | sed 's/<[^>]*>//g' > urls.txt
+          else
+            BEFORE="${{ github.event.before }}"
+            if [ -z "$BEFORE" ] || ! git cat-file -e "$BEFORE" 2>/dev/null; then BEFORE=HEAD~1; fi
+            git diff --name-only --diff-filter=AM "$BEFORE" HEAD -- 'dist/*.html' \
+              | grep -v 'dist/404.html' \
+              | sed -e "s#^dist/index.html#$SITE/#" -e "s#^dist/\(.*\)\.html#$SITE/\1#" > urls.txt || true
+            if git diff --name-only "$BEFORE" HEAD -- dist/llms.txt | grep -q .; then echo "$SITE/llms.txt" >> urls.txt; fi
+          fi
+          sort -u urls.txt -o urls.txt
+          echo "count=$(wc -l < urls.txt)" >> "$GITHUB_OUTPUT"
+          cat urls.txt
+      - name: Wait for Cloudflare Pages to serve the key file
+        if: steps.urls.outputs.count != '0'
+        run: |
+          KEY=$(python3 -c "import re;print(re.search(r'indexnow_key:\s*\"([0-9a-f]+)\"',open('entity.yml').read()).group(1))")
+          echo "KEY=$KEY" >> "$GITHUB_ENV"
+          for i in $(seq 1 30); do
+            if curl -fsS "https://blog.candjpropertyassessments.com/$KEY.txt" | grep -q "$KEY"; then exit 0; fi
+            sleep 20
+          done
+          echo "Key file not live after 10 minutes"; exit 1
+      - name: Submit to IndexNow
+        if: steps.urls.outputs.count != '0'
+        run: |
+          sleep 60  # let Cloudflare finish deploying the changed pages
+          python3 - <<'EOF'
+          import json, os, urllib.request
+          urls = [u.strip() for u in open("urls.txt") if u.strip()][:10000]
+          body = json.dumps({"host": "blog.candjpropertyassessments.com", "key": os.environ["KEY"],
+                             "keyLocation": f"https://blog.candjpropertyassessments.com/{os.environ['KEY']}.txt",
+                             "urlList": urls}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          with urllib.request.urlopen(req) as r:
+              print("IndexNow", r.status, "for", len(urls), "URLs")
+          EOF

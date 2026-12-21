@@ -1,5 +1,5 @@
 ---
-title: ECS Limited alternatives in 2026
+title: 'ECS Limited alternatives'
 description: Compare ECS Limited alternatives for investor-focused PCAs or combined diligence. Match the firm to your property, report requirements, and deadline.
 date: '2026-11-03'
 updated: '2026-11-09'

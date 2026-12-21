@@ -1,0 +1,48 @@
+# Single source of truth for who C&J is. build.py turns this into the
+# Organization / ProfessionalService JSON-LD on every page, the footer, the
+# /about page facts and llms.txt. Only put facts here that appear on
+# candjpropertyassessments.com or that Caleb has confirmed.
+name: C and J Property Assessments
+alternate_names:
+  - C&J Property Assessments
+url: https://candjpropertyassessments.com
+blog: https://blog.candjpropertyassessments.com
+telephone: "+1-336-312-6864"
+telephone_display: "(336) 312-6864"
+locality: Greensboro
+region: NC
+area_label: Triad area of North Carolina
+hours: "Mo-Fr 08:00-18:00"
+founded: "2005"
+area_served: [North Carolina, Virginia, South Carolina]
+services:
+  - Property condition assessments (ASTM E2018)
+  - Pre-contract inspections
+  - Commercial due-diligence inspections
+  - Routine commercial property inspections
+  - Capital needs and capital reserve assessments
+  - Life-safety and fire-safety inspections
+audience: [Commercial real estate investors, Lenders, Private equity funds, Hedge funds, Brokers]
+# Credentials exactly as the main site states them. Do not add others.
+credentials:
+  - Licensed appraisers with 20+ years of experience
+  - Follows CCPIA (Certified Commercial Property Inspectors Association) standards
+  - Built preferred vendor
+  - Members of the Appraisal Institute
+  - More than 1,000 properties assessed
+# Profile URLs that prove C&J is one entity across the web (schema "sameAs").
+# Add each one as soon as it exists. Empty entries are ignored.
+same_as:
+  google_business_profile: ""
+  ccpia_listing: ""
+  linkedin: ""
+  bbb: ""
+  bing_places: ""
+  apple_business: ""
+  facebook: ""
+  internachi: ""
+  angi: ""
+  thumbtack: ""
+# IndexNow key (Bing, Yandex, Seznam...). build.py writes /<key>.txt; the
+# GitHub Action pings changed URLs on every push to main.
+indexnow_key: "1f4c4720826d577d57a667e7624a55f6"

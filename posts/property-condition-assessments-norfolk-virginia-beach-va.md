@@ -23,6 +23,8 @@ faq:
   a: Timing depends on site access, document availability and scope, so confirm dates in the written proposal. C&J offers expedited delivery of the report within 24 to 48 hours of the site inspection for a higher fee, quoted per assignment. Call to order rush work.
 - q: Is a PCA a code compliance inspection?
   a: No. A PCA is a condition survey, not a code compliance inspection. It can note visible life-safety and accessibility concerns, but code, permit and zoning questions should be confirmed with the City of Norfolk, the City of Virginia Beach or the relevant local building official.
+service_city: Norfolk and Virginia Beach
+service_state: VA
 ---
 
 A property condition assessment (PCA) in Norfolk or Virginia Beach is a walk-through survey and document review of a commercial property that identifies physical deficiencies, immediate repairs and expected capital needs. In Hampton Roads, the assessment has to take water seriously: tidal and storm flooding, ground-floor and below-grade equipment, salt-air corrosion and roof attachment drive more capital surprises here than almost anywhere else in Virginia.

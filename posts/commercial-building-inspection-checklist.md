@@ -23,6 +23,7 @@ faq:
   a: A baseline inspection is visual and non-invasive. It does not include destructive testing, equipment operation testing, environmental sampling, mold or indoor air quality testing, a seismic review, a code compliance review or a full accessibility audit. Those require separate specialists, such as a Phase I environmental site assessment or an accessibility survey.
 - q: How fast can a commercial inspection report be delivered?
   a: Report timing depends on property size, scope and document availability. C&J Property Assessments offers expedited delivery within 24 to 48 hours of the site inspection for a higher fee, quoted per assignment and ordered by phone through the normal ordering process.
+pillar: true
 ---
 
 A commercial building inspection checklist for an acquisition or loan covers three things: the building systems to observe, the documents and interviews that explain their history, and the cost opinions the final report must deliver. The systems list follows the walk-through survey in [ASTM E2018](https://store.astm.org/e2018-24.html): site, structure and envelope, roofing, plumbing, HVAC, electrical, vertical transportation, life safety and fire protection, and interior elements.

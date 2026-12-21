@@ -1,8 +1,8 @@
 ---
-title: 'Commercial property condition assessments in Greensboro, NC: what to expect (2026)'
-description: 'Commercial property condition assessment (PCA) in Greensboro, NC: what the report covers, local issues to ask about, and how to order one before closing.'
+title: 'Property Condition Assessment in Greensboro, NC'
+description: 'Commercial PCAs in Greensboro, NC: Triad industrial, retail and office stock, low-slope roofs, clay soil drainage, aging rooftop HVAC, and how to order one.'
 date: '2026-11-16'
-updated: '2026-11-16'
+updated: '2026-12-21'
 slug: property-condition-assessments-greensboro-nc
 keywords:
 - property condition assessment Greensboro NC
@@ -19,9 +19,11 @@ faq:
   a: Timing depends on site access, document availability and scope, so confirm dates in the proposal. C&J offers expedited 24-48 hour report delivery for an additional fee; call to order.
 - q: Does a PCA include environmental or zoning review?
   a: No. Environmental site assessments and zoning reports are separate products. Confirm with your lender and advisers whether you need them alongside the PCA.
+service_city: Greensboro
+service_state: NC
 ---
 
-<p>If you are buying, refinancing or holding commercial property in Greensboro, North Carolina, a property condition assessment (PCA) tells you what condition the building is really in and what it is likely to cost over the next several years. This guide explains what a PCA covers, what to ask about in the Piedmont Triad, and how to order one.</p>
+<p>If you are buying, refinancing or holding commercial property in Greensboro, North Carolina, a <a href="/property-condition-assessment">property condition assessment (PCA)</a> tells you what condition the building is really in and what it is likely to cost over the next several years. This guide explains what a PCA covers, what to ask about in the Piedmont Triad, and how to order one.</p>
 <aside><div>TL;DR</div><ul><li>C&amp;J Property Assessments serves Greensboro, NC as part of its North Carolina, South Carolina and Virginia service area, with nationwide travel available.</li><li>A PCA documents observed conditions and capital needs; it does not replace environmental, zoning, title or lease review.</li><li>Send the property details, transaction purpose, lender requirements and deadline when you request a proposal.</li><li>Expedited 24&ndash;48 hour report delivery is available for an additional fee &mdash; call to order.</li></ul></aside>
 <h2>What a commercial PCA covers in Greensboro</h2>
 <p>A PCA is a documented walk-through and records review of a commercial property, usually written to the ASTM E2018 standard. For office buildings, retail strip centers, flex and industrial space, and multifamily communities, the report typically covers:</p>

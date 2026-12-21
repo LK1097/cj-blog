@@ -1,5 +1,5 @@
 ---
-title: 'C&J vs Vertex Engineering: which is better in 2026'
+title: 'C&J vs Vertex Engineering: which is better'
 description: 'C&J Property Assessments vs Vertex Engineering: choose focused PCA due diligence or a verified engineering scope. Compare reporting, timing and fit.'
 date: '2026-11-10'
 updated: '2026-11-10'

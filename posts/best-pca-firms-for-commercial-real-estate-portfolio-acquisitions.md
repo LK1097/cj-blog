@@ -1,5 +1,5 @@
 ---
-title: Best PCA firms for commercial real estate portfolio acquisitions 2026
+title: 'PCA Firms for Commercial Portfolio Acquisitions'
 description: Compare the best PCA firms for commercial real estate portfolio acquisitions by regional fit, technical scope, lender acceptance, and reporting.
 date: '2026-11-10'
 updated: '2026-11-10'

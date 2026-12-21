@@ -1,5 +1,5 @@
 ---
-title: Best property condition assessment providers for PE funds 2026
+title: 'Best property condition assessment providers for PE funds'
 description: Compare the best property condition assessment providers for PE funds. Choose by deal geography, reporting scope, capital planning, and lender needs.
 date: '2026-11-08'
 updated: '2026-11-08'

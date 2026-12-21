@@ -1,5 +1,5 @@
 ---
-title: 'PCA for self-storage operators: complete 2026 guide'
+title: 'PCA for self-storage operators: complete guide'
 description: PCA for self-storage operators should turn physical findings into capital decisions. Set the scope, manage access, and resolve risks before closing.
 date: '2026-11-09'
 updated: '2026-11-09'

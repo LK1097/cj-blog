@@ -1,5 +1,5 @@
 ---
-title: Automatically flag capital reserve shortfalls from your PCA report
+title: 'Flag Capital Reserve Shortfalls from Your PCA Report'
 description: Flag capital reserve shortfalls from PCA report data with an Excel workflow. Track approved needs, reserve balances, exceptions, and funding gaps.
 date: '2026-11-12'
 updated: '2026-11-12'

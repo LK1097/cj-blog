@@ -1,5 +1,5 @@
 ---
-title: Best capital needs assessment providers for CMBS refinancing 2026
+title: 'Best capital needs assessment providers for CMBS refinancing'
 description: Compare the best capital needs assessment providers for CMBS refinancing. Prioritize lender acceptance, clear capital schedules, and scope fit in 2026.
 date: '2026-11-08'
 updated: '2026-11-08'

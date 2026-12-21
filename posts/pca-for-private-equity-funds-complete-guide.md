@@ -1,5 +1,5 @@
 ---
-title: 'PCA for private equity funds: complete 2026 guide'
+title: 'PCA for private equity funds: complete guide'
 description: PCA for private equity funds starts with investment scope. Connect property findings to capital reserves, lender requirements, and post-close action plans.
 date: '2026-11-10'
 updated: '2026-11-10'

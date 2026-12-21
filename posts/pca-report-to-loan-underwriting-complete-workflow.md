@@ -1,5 +1,5 @@
 ---
-title: 'PCA report to loan underwriting: complete 2026 workflow'
+title: 'PCA report to loan underwriting: complete workflow'
 description: 'PCA report to loan underwriting: use a traceable workflow to map findings into reserves, credit decisions, and closing conditions without double counting.'
 date: '2026-11-10'
 updated: '2026-11-10'
