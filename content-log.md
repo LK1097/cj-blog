@@ -31,3 +31,4 @@ One line per new or refreshed article: date | slug | target keyword | new/refres
 2026-12-16 | capital-needs-assessment | capital needs assessment | new
 2026-12-18 | astm-e2018 | astm e2018 | new
 2026-12-21 | (sitewide) | AI visibility: entity schema, /about, disclosures, llms.txt, IndexNow, 18 title/meta rewrites, 7 internal links, years removed from titles | refresh
+2026-12-21 | about | brand: Google Business Profile sameAs, sister company (C and J Appraisal Company) | refresh

@@ -30,11 +30,14 @@ credentials:
   - Built preferred vendor
   - Members of the Appraisal Institute
   - More than 1,000 properties assessed
+# Related company (stated by Caleb 2026-12-21): C and J Appraisal Company is the
+# sister company (residential appraisals). Keep the two as separate businesses.
+sister_company: C and J Appraisal Company
 # Profile URLs that prove C&J is one entity across the web (schema "sameAs").
 # Add each one as soon as it exists. Empty entries are ignored.
 same_as:
-  google_business_profile: ""
-  ccpia_listing: ""
+  google_business_profile: "https://share.google/RkqG6PhJzOl0mdDNJ"   # Google share link from Caleb; swap for the full Maps URL if available
+  ccpia_listing: ""   # CCPIA has no per-company page (listing shows only in the Greensboro search); leave empty
   linkedin: ""
   bbb: ""
   bing_places: ""
