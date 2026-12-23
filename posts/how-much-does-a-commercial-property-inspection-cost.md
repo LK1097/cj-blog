@@ -1,106 +1,142 @@
 ---
-title: How much does a commercial property inspection cost in 2026?
-description: Compare commercial property inspection cost by scope, not fee alone. Check PCA requirements, exclusions, and specialist needs before choosing a provider.
+title: 'Commercial Property Inspection Cost: What Drives the Fee'
+description: 'What a commercial property inspection or PCA costs, how firms price it (per square foot, hourly or flat fee), what raises the fee and how to compare quotes.'
 date: '2026-11-13'
-updated: '2026-11-13'
+updated: '2026-12-23'
 slug: how-much-does-a-commercial-property-inspection-cost
-keywords: []
+pillar: true
+keywords:
+- commercial property inspection cost
+- commercial building inspection cost
+- property condition assessment cost
+- how much does a commercial inspection cost
+- pca cost
+- commercial inspection pricing
 source: ryze-import
 faq:
-- q: How do I budget for commercial property inspection cost in 2026?
-  a: Budget from a written, property-specific proposal with defined deliverables and exclusions. Keep the assessment fee separate from specialist follow-up, repair obligations, and capital reserves.
-- q: What's the best way to compare commercial inspection quotes?
-  a: Give every provider the same property brief and compare the same deliverables. Resolve differences in access assumptions, specialist involvement, report requirements, and follow-up responsibilities before selecting a proposal.
-- q: Does a PCA replace an environmental assessment?
-  a: A PCA does not replace an environmental assessment. Physical condition and environmental due diligence address different questions, so confirm each assignment separately with your lender and advisers.
-- q: Can I order the inspection before receiving lender requirements?
-  a: Confirm lender requirements before authorizing the inspection scope. Ordering first leaves unresolved whether the resulting assessment will satisfy the lender's intended use and reporting requirements.
-- q: Who provides commercial property inspections in the Carolinas and Virginia?
-  a: C and J Property Assessments provides commercial property inspection and PCA services in North Carolina, South Carolina, and Virginia, with nationwide travel available. Confirm the property's specific scope and reporting requirements in the proposal.
-- q: Does a PCA guarantee there are no hidden defects?
-  a: A PCA does not guarantee the absence of hidden defects. Read the scope and limitations to understand accessible areas, observation methods, and any recommendations for further investigation.
+- q: How much does a commercial property inspection cost?
+  a: There is no single price. Fees are set per assignment from the building's size and type, the scope (a pre-contract inspection or a full ASTM E2018 property condition assessment), any lender template, specialist needs, travel and the report deadline. The Certified Commercial Property Inspectors Association (CCPIA) publishes worked examples for its members ranging from a few hundred dollars for a small strip-mall unit to several thousand dollars for a 35,000 sq ft mixed office and warehouse building.
+- q: How do commercial inspectors price their work?
+  a: Commercial inspectors usually price by square foot, by the hour, as a flat fee for repetitive building types, or for very large assets as a percentage of the sale price. CCPIA's guidance gives hourly rates ranging "from $100 to over $500 per hour" and notes that per-square-foot rates are "very market-driven."
+- q: Is a property condition assessment more expensive than a commercial inspection?
+  a: A property condition assessment usually costs more than a limited pre-contract inspection because it adds document review, interviews, opinions of cost for immediate and short-term repairs and often a multi-year capital reserve table. Lender PCAs can add a required template, a longer forecast term and professional review, which add time to the assignment.
+- q: Does a rush report cost more?
+  a: Yes. C&J Property Assessments offers expedited delivery of the report within 24 to 48 hours of the site inspection for a higher fee, quoted per assignment. Rush work is ordered by phone through the normal ordering process.
+- q: Who pays for a commercial property inspection?
+  a: The party that orders and relies on the report usually pays. Buyers pay for pre-contract inspections and acquisition PCAs; on a loan, the borrower typically pays for the lender-ordered PCA as a third-party report cost at closing.
+- q: How do I get a quote from C&J Property Assessments?
+  a: Send the property address, building type and size, the purpose (acquisition, loan or refinance), any lender template and your report deadline through candjpropertyassessments.com/quote or by phone at (336) 312-6864. C&J serves Virginia, North Carolina and South Carolina, with nationwide travel available.
 ---
 
-<p>Commercial property inspection cost in 2026 depends on the property, inspection scope, specialist requirements, and reporting deadline; request a property-specific proposal rather than budgeting from a generic average. Confirm whether the proposal includes travel, specialist evaluations, and follow-up work, because the base inspection fee does not define the full due diligence scope.</p>
-<aside><div>TL;DR</div><ul><li>Compare commercial property inspection cost against the same inspection scope, report requirements, and exclusions.</li><li>C and J Property Assessments provides property condition assessment services for commercial investors, lenders, and private equity funds.</li><li>Separate the inspection fee from repair obligations and capital reserves identified during due diligence.</li><li>Confirm lender requirements before authorizing a commercial inspection or PCA.</li></ul></aside>
-<h2>Why this matters</h2>
-<p>An inspection proposal is a scope decision before it is a purchasing decision. A report that excludes an investigation your lender requires leaves unfinished work, regardless of the initial fee.</p>
-<p>For a useful comparison, <a href="https://candjpropertyassessments.com/quote">request a quote</a> with the property address, building information, transaction purpose, and reporting deadline. Ask each provider to respond to the same requirements. <strong>Compare equivalent deliverables, not proposal totals in isolation.</strong></p>
-<h2>How much does a commercial property inspection cost in 2026?</h2>
-<p>Your cost is the fee for an agreed <a href="/commercial-property-inspection">commercial property inspection</a> and report, with additional services included or excluded according to the engagement. Establish that scope before treating any proposal as your acquisition budget.</p>
-<p>The following comparison separates common inspection assignments. These are purchasing categories, not interchangeable packages or a statement that every provider includes the same services.</p>
-<table><thead><tr><th>Inspection assignment</th><th>Best for</th><th>What to specify</th><th>Main limitation</th></tr></thead><tbody><tr><td>Pre-contract commercial inspection</td><td>Buyers evaluating physical condition before committing</td><td>Accessible areas, systems reviewed, findings format, and delivery date</td><td>A limited assignment does not automatically meet lender requirements</td></tr><tr><td>Property condition assessment</td><td>Investors and lenders needing organized physical due diligence</td><td>Applicable standard, document review, site observations, and report requirements</td><td>Baseline observations do not replace every specialist investigation</td></tr><tr><td>Routine commercial inspection</td><td>Owners tracking condition during operations</td><td>Inspection frequency, recurring concerns, and follow-up responsibilities</td><td>An operational inspection is not automatically an acquisition-ready assessment</td></tr><tr><td>Specialist evaluation</td><td>Buyers resolving a defined technical concern</td><td>The system or defect, investigation method, and required specialist findings</td><td>A focused evaluation does not assess the whole property</td></tr></tbody></table>
-<p>Ask for the proposal to distinguish the initial assignment from work authorized after findings emerge. A roof concern, inaccessible equipment, or unresolved structural observation needs a documented next step—not an assumption that additional investigation is already included.</p>
-<h3>Separate inspection fees from ownership obligations</h3>
-<p>The inspection fee pays for the assessment described in the agreement. Repair obligations and capital reserves are different budget categories, even when the report informs both.</p>
-<p>Keep those categories separate in your investment model. Combining the assessment fee with anticipated building work hides the difference between acquiring information and funding the physical asset.</p>
-<h2>Pre-contract inspections: best for early transaction decisions</h2>
-<p>A pre-contract inspection supports a decision about whether to proceed and what requires further investigation. Specify the physical areas and systems you need reviewed, along with the form of the written findings.</p>
-<p>Its advantage is a transaction-focused assignment. Its limitation is scope: a narrow inspection does not establish that every lender requirement, specialist concern, or reserve-planning need has been addressed.</p>
-<p>Before commissioning this assignment, identify who will use the findings. A buyer's internal screening needs and a lender's underwriting requirements are not necessarily the same.</p>
-<h2>Property condition assessments: best for formal due diligence</h2>
-<p>A property condition assessment organizes information about a commercial property's physical condition for transaction and ownership decisions. ASTM E2018 provides a guide for baseline property condition assessments; identify the applicable requirements in the engagement rather than relying on the acronym alone.</p>
-<p>The benefit is an agreed framework for observations, document review, and reporting. The limitation is that a baseline PCA is not a guarantee of future performance or a substitute for every invasive test, engineering analysis, or environmental investigation.</p>
-<p>For your 2026 acquisition, send the lender's requirements before the proposal is finalized. Confirm the report's intended users, required deliverables, and treatment of issues that need additional investigation.</p>
-<h2>Routine inspections: best for ongoing condition tracking</h2>
-<p>Routine commercial inspections support ownership oversight between transactions. Define the recurring concerns, accessible areas, reporting format, and responsibility for acting on findings.</p>
-<p>The advantage is continuity: repeat inspections create a record of observed conditions. The limitation is that an operational inspection does not automatically provide the documentation required for a sale, refinance, or acquisition.</p>
-<p>If a transaction is approaching, compare the existing inspection scope with the new recipient's requirements. Do not assume an earlier report can serve a different purpose without review.</p>
-<h2>Why commercial property inspection cost varies</h2>
-<p>The work required to assess a property depends on more than its floor area. Use these factors to explain differences between proposals and to identify where scopes do not match.</p>
-<ul>
-<li><strong>Property scale and configuration.</strong> Multiple buildings, separate tenant spaces, and dispersed site improvements affect the areas that require observation. Describe the actual configuration rather than supplying only a total area.</li>
-<li><strong>Building systems.</strong> Roof assemblies, mechanical equipment, electrical distribution, plumbing, and other systems create different investigation needs. Identify known equipment and unusual systems before requesting proposals.</li>
-<li><strong>Access arrangements.</strong> Locked rooms, tenant restrictions, unavailable personnel, and inaccessible areas affect what an assessor can observe. Clarify who arranges access and how unresolved access issues will be documented.</li>
-<li><strong>Records and known concerns.</strong> Maintenance records, prior reports, warranties, and documented defects inform the investigation. Share them early so the proposal addresses known issues rather than treating them as surprises.</li>
-<li><strong>Specialist requirements.</strong> Structural, roofing, mechanical, or other technical questions require clearly defined responsibilities. Establish whether specialist services are included, separately authorized, or outside the assignment.</li>
-<li><strong>Location and deadline.</strong> Travel arrangements, site coordination, and report delivery requirements belong in the written proposal. Confirm the date you need the completed report, not just the date of the site visit.</li>
-</ul>
-<p><strong>A proposal is comparable only when its assumptions are comparable.</strong> Ask providers to identify those assumptions explicitly instead of interpreting a shorter scope as greater efficiency.</p>
-<h2>How do you get comparable inspection proposals?</h2>
-<p>Use the same property brief for every provider. For a 2026 transaction, include the current deal schedule and the actual date by which the report must support your decision.</p>
-<ol>
-<li><strong>Define the decision.</strong> State whether the assignment supports acquisition, lending, refinancing, seller preparation, or ongoing ownership. Identify the people who will rely on the findings.</li>
-<li><strong>Describe the property.</strong> Provide the address, available building information, occupancy details, known systems, and existing reports. Distinguish confirmed facts from information awaiting verification.</li>
-<li><strong>Confirm access.</strong> Identify the site contact, tenant restrictions, roof access arrangements, and areas requiring special coordination. Assign responsibility for resolving access problems.</li>
-<li><strong>Set report requirements.</strong> Supply lender instructions and specify the applicable assessment framework, required findings, supporting photographs, and treatment of capital needs.</li>
-<li><strong>Compare exclusions.</strong> Read each proposal for omitted investigations, specialist services, travel arrangements, report revisions, and follow-up responsibilities. Resolve differences before authorizing the work.</li>
-</ol>
-<p>A clear brief does not eliminate findings that require further investigation. It establishes how those findings will be handled and who has authority to approve additional work.</p>
-<figure><img alt="Proposal comparison process from defining the decision to comparing exclusions" height="933" loading="lazy" src="/static/img/how-much-does-a-commercial-property-inspection-cost-1.webp" width="1400"/><figcaption>Give each provider the same brief before comparing inspection proposals.</figcaption></figure>
-<h2>What should you check before accepting a proposal?</h2>
-<p>Read the engagement as an allocation of responsibilities. The scope should explain what the provider will do, what you must supply, and what remains outside the assignment.</p>
-<h3>Deliverables and intended use</h3>
-<p>Confirm that the written report supports the actual transaction. Identify the intended recipients and ask whether any reliance documentation or recipient-specific requirements need separate arrangements.</p>
-<p>Check how findings will be organized. Your acquisition team needs to distinguish observed defects, unresolved questions, and recommendations for additional investigation without treating them as equivalent conclusions.</p>
-<h3>Exclusions and change authorization</h3>
-<p>Ask how additional services are approved. An unexpected finding should trigger a defined authorization process, not uncertainty about whether someone has already commissioned further work.</p>
-<p>Also confirm what happens when an area cannot be accessed. The engagement should distinguish a documented limitation from a completed observation and explain the process for any return visit.</p>
-<h3>Timing and supporting information</h3>
-<p>For a 2026 closing, separate the site-visit date from the completed-report deadline. Establish when property records, access confirmations, and lender instructions must be supplied.</p>
-<p>A scheduled inspection alone does not establish that the report will be ready for underwriting. Put the required deliverable and delivery date in writing.</p>
-<h2>Which provider fits a commercial acquisition?</h2>
-<p><strong>C and J Property Assessments is suited to commercial investors, lenders, and private equity funds seeking property condition assessment services.</strong> Its services include PCAs, pre-contract inspections, routine commercial inspections, and commercial due diligence inspections in North Carolina, South Carolina, and Virginia, with nationwide travel available.</p>
-<p>That service scope fits commercial transaction and ownership needs. The boundary remains the individual engagement: confirm the required specialists, access arrangements, report recipients, and delivery commitments rather than assuming every requirement is included.</p>
-<p>When engaging C and J Property Assessments for a property condition assessment, supply the same brief you use to evaluate other proposals. A relevant provider still needs a clearly defined assignment.</p>
+A commercial property inspection has no fixed price: the fee is set per assignment from the building's size and type, the scope of work, the lender's requirements and the deadline. Published industry guidance shows the range is wide, from a few hundred dollars for a small single-tenant unit to several thousand dollars for a mid-size mixed-use building, with large assets priced higher still.
 
-<h2>Is a commercial inspection the same as a PCA?</h2>
-<p>A commercial inspection and a PCA are not automatically the same assignment. Compare the written scope, applicable framework, document review, reporting requirements, and intended use rather than relying on the service label.</p>
-<p>If your lender requests a PCA, obtain those requirements before ordering a general commercial inspection. Renaming a report does not change the work performed.</p>
-<h2>Does the inspection fee include specialist investigations?</h2>
-<p>The engagement determines whether specialist investigations are included. Ask which disciplines participate, what questions they will address, and whether further investigation requires separate authorization.</p>
-<p>Treat an unresolved recommendation as an open due diligence item. A recommendation to consult a specialist is not the specialist's conclusion.</p>
-<h2>Can you use an existing report instead of commissioning another?</h2>
-<p>An existing report is useful background, but its suitability depends on its scope, observed conditions, intended users, and the current transaction's requirements. Confirm permitted reliance and review any changes to the property since the assessment.</p>
-<p>Do not treat possession of a report as proof that your lender or investment committee can use it. Establish acceptance before removing the assessment from your due diligence plan.</p>
+The most reliable way to budget is to give every firm the same property brief and compare proposals line by line. This guide explains how inspectors price commercial work, what raises or lowers the fee, and how to read a quote so the cheapest proposal does not become the most expensive report.
 
+## Why does inspection cost matter in a commercial deal?
 
-<h2>One last thing</h2>
-<p><strong>The most consequential exclusion is the one nobody owns.</strong> Before approving a 2026 inspection proposal, assign responsibility for every follow-up item: who authorizes it, who commissions it, and who confirms that the finding has been resolved before the transaction decision.</p>
-<h2>Related guides</h2>
-<ul>
-<li><a href="/how-to-connect-a-pca-report-to-your-due-diligence-checklist">Connect a PCA report to your due diligence checklist</a></li>
-<li><a href="/pca-for-commercial-lenders-complete-guide">PCA guidance for commercial lenders</a></li>
-<li><a href="/pca-findings-to-capex-reserve-budget-complete-workflow">Turn PCA findings into a capital reserve budget</a></li>
-<li><a href="/pca-for-private-equity-funds-complete-guide">PCA guidance for private equity funds</a></li>
-</ul>
+The inspection fee is small next to the decisions it informs. A property condition assessment (PCA) sets the immediate repair list, the short-term repair budget and the capital reserve table that buyers use to renegotiate price and lenders use to size escrows and replacement reserves.
+
+That is why investors, lenders and funds should judge a quote by what it delivers, not by its total:
+
+- **Buyers and private equity funds** need findings early enough to act inside the due diligence window, with costs they can put straight into the acquisition model.
+- **Lenders** need a report written to their template and acceptable to their underwriters, so the loan does not stall on a missing section.
+- **Brokers** need a timeline that does not push the closing date.
+
+A low fee for a report that a lender rejects, or one delivered after the contingency expires, is the most expensive option on the table.
+
+## How do commercial inspectors price their work?
+
+Commercial inspectors use four pricing methods: a rate per square foot, an hourly rate, a flat fee for repetitive building types, and for very large assets a percentage of the sale price. Most proposals blend them, for example a square-foot base plus flat fees for travel or specialists.
+
+The [Certified Commercial Property Inspectors Association](https://ccpia.org/how-to-price-a-commercial-building-inspection/) (CCPIA), whose standards C&J follows, publishes fee-setting guidance for its members. Its examples show how each method works. They are illustrations for inspectors setting their own fees, not market averages or C&J prices.
+
+| Method | How it works | CCPIA example |
+|---|---|---|
+| Per square foot | A rate per square foot that differs by space type | $0.06/sq ft for warehouse space and $0.10/sq ft for office space |
+| Hourly | Estimated hours on site and writing the report, times an hourly rate | Rates "from $100 to over $500 per hour"; a 35,000 sq ft office/warehouse at $300/hr comes to $3,375 plus $250 for a second inspector |
+| Flat fee | One price for a repeated, predictable building type | A $450 base fee for a 1,200 sq ft strip-mall condo unit |
+| Percentage of sale price | Used on very large projects, with specialists paid from the fee | 1% to 2% of a $17 million, 300,000 sq ft shopping center, or $17,000 to $34,000 depending on systems and scope |
+
+### Why per-square-foot pricing varies by space type
+
+Open warehouse space is faster to observe than finished office space, which has more ceilings, rooms, fixtures and mechanical zones. CCPIA's [hourly method](https://ccpia.org/calculating-your-inspection-fee-the-hourly-approach/) assumes an inspector covers about 2,000 sq ft of office per hour against about 4,000 sq ft of open warehouse. A flex building with a large office build-out therefore costs more per square foot than a bulk distribution building of the same size.
+
+### What the fee calculator adds for age and height
+
+CCPIA's [fee calculator](https://ccpia.org/instructions-for-the-commercial-property-inspection-fee-calculator/) adds a charge per year of building age and per story, plus flat items such as "travel expenses, specialty consultant fees, ancillary services." Older and taller buildings take longer to assess and document.
+
+## What does a commercial property inspection cost by type of assignment?
+
+The type of assignment matters more than the building's size. A narrow pre-contract inspection costs the least; a lender PCA with a long reserve term and professional review costs the most. Ask each firm to name the assignment type in its proposal so you compare like with like.
+
+| Assignment | What you get | Relative cost |
+|---|---|---|
+| Pre-contract inspection | Walk-through of the main systems with written findings to support a go or no-go decision | Lowest |
+| Routine commercial inspection | Repeat condition check for an owner between transactions | Low; often priced per visit |
+| [Property condition assessment](/property-condition-assessment) (ASTM E2018) | Walk-through survey, document review, interviews, and a property condition report with opinions of cost | Moderate |
+| Lender PCA or capital needs assessment | PCA to the lender's template, with a reserve table over the loan term and any required certification | Highest |
+
+A full [commercial property inspection](/commercial-property-inspection) guide explains what each format covers on site.
+
+### Why a lender PCA costs more
+
+Lender templates add work beyond the baseline standard. Fannie Mae's [multifamily PCA instructions (Form 4099)](https://www.schousing.sc.gov/sites/schousing/files/Documents/Development/SRDP/2025/FM-Instructions%20for%20Performing%20a%20Multifamily%20Property%20Condition%20Assessment%20(PCA)%20Form%204099.pdf), for example, call for an evaluation period covering the loan term plus two years beyond maturity, cost estimates that cite their source, and a report reviewed and certified by a professional engineer or licensed architect. Each requirement adds hours, so send the lender's template before you ask for a quote.
+
+### What ASTM E2018-24 changes about scope
+
+The current edition of the PCA standard, [ASTM E2018-24](https://store.astm.org/e2018-24.html), puts more weight on the user setting objectives and refining the scope of work for each PCA. In practice, the user now decides more of what goes into a PCA, such as the reporting threshold and any added scope, and each of those decisions changes the fee. See the [ASTM E2018 guide](/astm-e2018) for what the standard requires and excludes.
+
+## What raises or lowers the fee?
+
+Seven factors explain most of the difference between two quotes for the same property. If one proposal is far lower than the others, check which of these it has narrowed.
+
+1. **Size and configuration.** Several buildings, many tenant suites or a large site take longer to cover than one open box of the same total area.
+2. **Property type and systems.** Office, hotel, multifamily and medical space have more finishes and mechanical zones than warehouse or self-storage. Elevators, central plants and fire-protection systems add time.
+3. **Age and height.** Older buildings carry more deferred maintenance to document; taller buildings add roofs, risers and stairwells.
+4. **Units or suites sampled.** Multifamily and multi-tenant PCAs sample units. A higher sample, often set by the lender, raises the fee.
+5. **Reporting requirements.** A lender template, a longer reserve term or a professional certification adds report time.
+6. **Specialists.** Roof, structural or MEP specialists, or tests such as infrared scans, are often quoted separately.
+7. **Travel and deadline.** Distance from the assessor's base and a compressed delivery date both add cost.
+
+The documents you provide also affect the fee. Maintenance logs, roof warranties, prior reports, permits and capital expenditure history shorten research time and sharpen the cost tables.
+
+![Proposal comparison process from defining the decision to comparing exclusions](/static/img/how-much-does-a-commercial-property-inspection-cost-1.webp)
+
+## How much does a rush commercial inspection cost?
+
+A rush report costs more than standard delivery because the assessor has to rearrange the schedule and write the report immediately after the site visit. C&J Property Assessments delivers expedited reports within 24 to 48 hours of the site inspection for a higher fee, quoted per assignment.
+
+There is no separate booking system for rush work: call (336) 312-6864 to order through the normal process and give the closing or contingency date. The guide to [requesting a rush PCA report before closing](/how-to-request-a-rush-pca-report-before-closing) lists what to have ready so the site visit can be scheduled quickly.
+
+## What should be in a commercial inspection quote?
+
+A comparable quote names the assignment type, the standard, the deliverables, the exclusions and the delivery date. If any of those is missing, ask before you sign.
+
+- **Standard and edition.** For a PCA, the proposal should cite ASTM E2018 and the edition followed.
+- **Scope of the walk-through.** Which buildings, roofs, units and systems are included, and how inaccessible areas are handled.
+- **Report contents.** Photographs, immediate and short-term repair lists, the reserve term and the reporting threshold.
+- **Intended users and reliance.** Whether your lender or investors can rely on the report, and whether a reliance letter costs extra.
+- **Exclusions.** Environmental work, invasive testing, code compliance reviews and specialist evaluations are usually outside a baseline PCA.
+- **Change authorization.** How additional work is approved when a finding needs a specialist.
+- **Delivery date.** The date of the completed report, not only the site visit.
+
+A low fee that excludes the specialist your lender will ask for later does not save money; it moves the cost and the delay to the end of the deal.
+
+## Is a commercial inspection worth the cost?
+
+A commercial inspection is worth its cost when the findings change the price, the loan terms or the hold plan, which is usually the case on any property with roofs, HVAC equipment or paving near the end of their useful life. The report converts deferred maintenance into a dollar figure that can be negotiated before closing instead of absorbed after it.
+
+On a lender-financed deal the question is settled: lenders require a PCA, and the remaining choice is the firm. Choose on scope, lender acceptance and delivery date first, then compare fees between firms that meet all three.
+
+## How do you get a commercial property inspection quote in VA, NC or SC?
+
+Send the same brief to every firm: property address, building type, size and age, number of buildings and units, the purpose (acquisition, loan or refinance), any lender template, known issues, available documents and your report deadline.
+
+C&J Property Assessments, based in Greensboro, NC, provides property condition assessments, pre-contract inspections, routine commercial inspections, commercial due-diligence inspections, capital needs assessments and life-safety inspections across Virginia, North Carolina and South Carolina, with nationwide travel available. Each assignment is quoted individually after reviewing the property details. Review the [commercial services](https://candjpropertyassessments.com/services/commercial) or [request a quote](https://candjpropertyassessments.com/quote).
+
+## Related guides
+
+- [Commercial property inspection: types, scope and process](/commercial-property-inspection)
+- [Property condition assessment: scope, report and costs](/property-condition-assessment)
+- [How to request a rush PCA report before closing](/how-to-request-a-rush-pca-report-before-closing)
+- [Turn PCA findings into a capital reserve budget](/pca-findings-to-capex-reserve-budget-complete-workflow)

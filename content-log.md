@@ -33,3 +33,4 @@ One line per new or refreshed article: date | slug | target keyword | new/refres
 2026-12-21 | (sitewide) | AI visibility: entity schema, /about, disclosures, llms.txt, IndexNow, 18 title/meta rewrites, 7 internal links, years removed from titles | refresh
 2026-12-21 | about | brand: Google Business Profile sameAs, sister company (C and J Appraisal Company) | refresh
 2026-12-21 | real-estate-due-diligence-services | real estate due diligence services | new
+2026-12-23 | how-much-does-a-commercial-property-inspection-cost | commercial property inspection cost | refresh
