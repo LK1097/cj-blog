@@ -160,7 +160,7 @@ Climate shortens the life of several components across the Mid-Atlantic and Sout
 
 - **Humidity and moisture** shorten the life of sealants, roofing and wood framing, and can hide damage in wall assemblies.
 - **Heavy cooling loads** make HVAC equipment one of the largest line items in most multifamily and commercial forecasts.
-- **Coastal wind and hurricane exposure** in Wilmington, Charleston, Myrtle Beach and Norfolk/Virginia Beach affect roof attachment, windows and rooftop equipment.
+- **Coastal wind and hurricane exposure** in Wilmington, Charleston, Myrtle Beach and [Norfolk/Virginia Beach](/property-condition-assessments-norfolk-virginia-beach-va) affect roof attachment, windows and rooftop equipment.
 - **Salt air corrosion** near the coast reduces the life of exterior metals, railings and condensing units.
 
 C&J also publishes local guides for markets across the territory, including [Charlotte](https://blog.candjpropertyassessments.com/property-condition-assessments-charlotte-nc), [Richmond](https://blog.candjpropertyassessments.com/property-condition-assessments-richmond-va) and [Charleston](https://blog.candjpropertyassessments.com/property-condition-assessments-charleston-sc).

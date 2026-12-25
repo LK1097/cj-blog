@@ -127,7 +127,7 @@ The guide is national, but local conditions shape what the field observer looks 
 
 - **Humidity and moisture** shorten the life of sealants, roofing and wood framing, and can hide damage in wall assemblies.
 - **HVAC equipment** is often one of the largest cost items because of long cooling seasons.
-- **Coastal exposure** in Wilmington, Charleston, Myrtle Beach and Norfolk/Virginia Beach affects roof attachment, windows, rooftop equipment and exterior metals.
+- **Coastal exposure** in Wilmington, Charleston, [Myrtle Beach](/property-condition-assessments-myrtle-beach-sc) and Norfolk/Virginia Beach affects roof attachment, windows, rooftop equipment and exterior metals.
 - **Building and fire department records** vary by jurisdiction, so record requests should start early in the due-diligence period.
 
 For market-specific detail, see our local guides to [property condition assessments in Charlotte](https://blog.candjpropertyassessments.com/property-condition-assessments-charlotte-nc) and [Richmond](https://blog.candjpropertyassessments.com/property-condition-assessments-richmond-va), or the broader [property condition assessment](https://blog.candjpropertyassessments.com/property-condition-assessment) guide.

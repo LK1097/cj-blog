@@ -1,8 +1,8 @@
 ---
-title: 'PCA for commercial lenders: complete guide'
-description: 'PCA for commercial lenders: define scope before hiring. Connect condition findings to reserves, repair requirements, and documented credit decisions.'
+title: 'PCA Reports for Commercial Lenders: What to Require'
+description: 'What commercial lenders should require in a PCA report: ASTM E2018 scope, immediate repairs, replacement reserves and how findings feed the credit decision.'
 date: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-12-25'
 slug: pca-for-commercial-lenders-complete-guide
 keywords: []
 source: ryze-import

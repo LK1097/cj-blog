@@ -34,3 +34,5 @@ One line per new or refreshed article: date | slug | target keyword | new/refres
 2026-12-21 | about | brand: Google Business Profile sameAs, sister company (C and J Appraisal Company) | refresh
 2026-12-21 | real-estate-due-diligence-services | real estate due diligence services | new
 2026-12-23 | how-much-does-a-commercial-property-inspection-cost | commercial property inspection cost | refresh
+2026-12-25 | apartment-building-inspection | apartment building inspection | new
+2026-12-25 | (hand-off) | 5 internal links, 3 title/meta rewrites (nnn-investors, commercial-lenders, inspection-support-network-alternatives) | refresh

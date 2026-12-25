@@ -1,8 +1,8 @@
 ---
-title: 'Property Condition Assessment Firms for NNN Investors'
-description: Compare the best PCA companies for NNN investors. Choose by regional fit, engineering needs, and lease-related risks before commissioning your report.
+title: 'PCA Consultants for NNN Investors: How to Choose'
+description: 'How to choose property condition assessment consultants for a NNN deal: roof and structure risk, lease repair duties, lender fit and coverage in NC, SC, VA.'
 date: '2026-11-08'
-updated: '2026-11-08'
+updated: '2026-12-25'
 slug: best-property-condition-assessment-companies-for-nnn-investors
 keywords: []
 source: ryze-import
