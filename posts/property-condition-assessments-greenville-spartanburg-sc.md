@@ -90,7 +90,7 @@ Several Upstate mill conversions have used state textile mill credits or histori
 
 ## What should a PCA look for in Upstate multifamily properties?
 
-For apartment communities, the capital budget usually turns on exterior wood components, roofs, unit HVAC and site drainage.
+For [apartment communities](https://blog.candjpropertyassessments.com/apartment-building-inspection), the capital budget usually turns on exterior wood components, roofs, unit HVAC and site drainage.
 
 - **Stairs, balconies and breezeways:** Wood stairs and balconies on 1970s through 1990s garden communities deteriorate under the Upstate's humid summers. Look for rot, loose railings, corroded connectors and failed flashing at ledger boards.
 - **Siding and trim:** Note damaged siding, trim and sealant, and evidence of water behind the cladding.

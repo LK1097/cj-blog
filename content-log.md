@@ -38,3 +38,5 @@ One line per new or refreshed article: date | slug | target keyword | new/refres
 2026-12-25 | (hand-off) | 5 internal links, 3 title/meta rewrites (nnn-investors, commercial-lenders, inspection-support-network-alternatives) | refresh
 2026-12-28 | property-condition-assessments-virginia | property condition assessment virginia | new
 2026-12-30 | property-condition-assessments-in-north-carolina-who-to-hire-and-what-to-expect | property condition assessment north carolina | refresh
+2027-01-01 | property-condition-assessments-south-carolina | property condition assessment south carolina | new
+2027-01-01 | (hand-off) | 3 internal links (greenville-spartanburg-sc, durham-nc, brokers guide), 2 title/meta rewrites (mixed-use, CNA multifamily); richmond-va link skipped | refresh

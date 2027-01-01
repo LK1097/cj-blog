@@ -1,8 +1,8 @@
 ---
-title: 'Best PCA firms for mixed-use developments'
-description: Compare the best PCA firms for mixed-use developments. Choose by regional fit, shared-system coverage, engineering needs, and lender-ready scope.
+title: 'Mixed-Use PCA Firms: Shared Systems and Lifecycle Plans'
+description: 'How to choose a PCA firm for a mixed-use property: shared roof and MEP systems, condition and lifecycle planning, lender-ready scope and NC, SC, VA coverage.'
 date: '2026-11-08'
-updated: '2026-11-09'
+updated: '2027-01-01'
 slug: best-pca-firms-for-mixed-use-developments
 keywords: []
 source: ryze-import

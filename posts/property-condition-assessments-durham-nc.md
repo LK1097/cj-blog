@@ -90,7 +90,7 @@ A standard PCA reports on base building systems. It does not certify fume hoods,
 
 ## What should a PCA look for in Durham multifamily properties?
 
-For Durham apartment communities, the capital budget usually turns on exterior wood components, roofs, unit HVAC and site drainage.
+For Durham [apartment communities](https://blog.candjpropertyassessments.com/apartment-building-inspection), the capital budget usually turns on exterior wood components, roofs, unit HVAC and site drainage.
 
 - **Stairs, balconies and breezeways:** Wood stairs and balconies on 1980s and 1990s garden communities deteriorate under Piedmont humidity and heavy summer rain. Look for rot, loose railings, corroded connectors and failed flashing at ledger boards.
 - **Siding and trim:** Note damaged or deteriorated siding, trim and sealant, and evidence of water behind the cladding.

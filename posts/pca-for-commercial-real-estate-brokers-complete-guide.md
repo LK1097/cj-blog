@@ -43,7 +43,7 @@ faq:
 <li>Ask how urgent observations will be communicated before final delivery.</li>
 </ul>
 <h3>Assemble records before the site visit</h3>
-<p>Start with a shared folder and a document request list. Ask the owner or property manager for existing reports, maintenance records, available drawings, equipment information, and records of completed repairs. Label documents by building, system, and date so the assessor can distinguish current evidence from superseded material.</p>
+<p>Start with a shared folder and a <a href="/commercial-building-inspection-checklist">document request list</a>. Ask the owner or property manager for existing reports, maintenance records, available drawings, equipment information, and records of completed repairs. Label documents by building, system, and date so the assessor can distinguish current evidence from superseded material.</p>
 <p>For multi-tenant properties, separate landlord-controlled areas from tenant-controlled spaces. A broker needs to know who can authorize entry, who holds maintenance records, and which spaces require advance coordination. Do not assume a tenant’s operational staff can approve access to every building system.</p>
 <p>Missing records are not proof of a defect. They are an information gap that the report should distinguish from an observed deficiency. Keep <strong>1 issue register</strong> for unanswered document requests and access questions so separate email threads do not become competing records.</p>
 <ul>

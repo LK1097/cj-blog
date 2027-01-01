@@ -1,8 +1,8 @@
 ---
-title: 'Best capital needs assessment providers for multifamily'
-description: Compare the best capital needs assessment providers for multifamily. Choose by lender acceptance, reserve-plan detail, and acquisition diligence scope.
+title: 'Capital Needs Assessment Providers for Multifamily'
+description: 'How to choose a capital needs assessment provider for multifamily: lender acceptance, reserve-table detail, unit sampling and coverage in NC, SC and VA.'
 date: '2026-11-08'
-updated: '2026-11-08'
+updated: '2027-01-01'
 slug: best-capital-needs-assessment-providers-for-multifamily
 keywords: []
 source: ryze-import
